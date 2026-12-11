@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações | Horizontes JV</title>
+    <link rel="stylesheet" href="css/destinos.css">
+    <link rel="stylesheet" href="css/perfil.css">
+    <script src="js/tema.js"></script>
+</head>
+<body class="destinos-page">
+
+    <nav class="navbar">
+        <div class="nav-logo">
+            <a href="index.html">Horizontes JV</a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinos.html">Destinos</a></li>
+            <li><a href="roteiro.html">Meu Roteiro</a></li>
+            <li><a href="perfil.html">Configurações</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Configurações</h1>
+        <p>Cuide do seu perfil e deixe o site do seu jeito</p>
+    </header>
+
+    <main class="pf-main">
+
+            <section class="pf-caixa" aria-labelledby="t-dados">
+                <h2 id="t-dados">Dados pessoais</h2>
+
+                <form id="form-perfil">
+                    <div class="pf-campo">
+                        <label for="pf-nome">Nome</label>
+                        <input id="pf-nome" type="text" maxlength="60" autocomplete="name">
+                    </div>
+                    <div class="pf-campo">
+                        <label for="pf-email">E-mail</label>
+                        <input id="pf-email" type="email" autocomplete="email" placeholder="nome@exemplo.com">
+                    </div>
+                    <div class="pf-acoes">
+                        <button type="submit" class="destinos-button">Salvar alterações</button>
+                        <p class="pf-msg" id="msg-perfil" role="status"></p>
+                    </div>
+                </form>
+            </section>
+
+            <section class="pf-caixa" aria-labelledby="t-tema">
+                <h2 id="t-tema">Aparência</h2>
+                <p class="pf-desc">Escolha como o Horizontes JV aparece para você.</p>
+
+                <fieldset class="pf-temas">
+                    <legend class="pf-sr">Tema</legend>
+
+                    <label class="pf-tema">
+                        <input type="radio" name="tema" value="claro">
+                        <span class="pf-tema-card">
+                            <span class="pf-previa pf-previa-claro" aria-hidden="true"></span>
+                            <span class="pf-tema-nome">Claro</span>
+                        </span>
+                    </label>
+
+                    <label class="pf-tema">
+                        <input type="radio" name="tema" value="escuro">
+                        <span class="pf-tema-card">
+                            <span class="pf-previa pf-previa-escuro" aria-hidden="true"></span>
+                            <span class="pf-tema-nome">Escuro</span>
+                        </span>
+                    </label>
+
+                    <label class="pf-tema">
+                        <input type="radio" name="tema" value="auto">
+                        <span class="pf-tema-card">
+                            <span class="pf-previa pf-previa-auto" aria-hidden="true"></span>
+                            <span class="pf-tema-nome">Automático</span>
+                        </span>
+                    </label>
+                </fieldset>
+            </section>
+
+            <section class="pf-caixa pf-restaurar" aria-labelledby="t-restaurar">
+                <div>
+                    <h2 id="t-restaurar">Restaurar padrão</h2>
+                    <p class="pf-desc">Apaga os dados salvos neste navegador e volta o tema para Claro.</p>
+                    <p class="pf-msg" id="msg-restaurar" role="status"></p>
+                </div>
+                <button type="button" id="btn-restaurar" class="pf-btn-aviso">Restaurar</button>
+            </section>
+
+    </main>
+
+    <footer>
+        <h2>Boas Férias!</h2>
+        <p>Todos os direitos reservados de Horizontes JV</p>
+    </footer>
+
+    <script src="js/perfil.js"></script>
+</body>
+</html>

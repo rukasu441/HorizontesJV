@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Roteiro | Horizontes JV</title>
+    <link rel="stylesheet" href="css/roteiro.css">
+    <link rel="stylesheet" href="css/roteiro-lista.css">
+    <script src="js/tema.js"></script>
+</head>
+<body class="destinos-page">
+
+    <nav class="navbar">
+        <div class="nav-logo">
+            <a href="index.html">Horizontes JV</a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinos.html">Destinos</a></li>
+            <li><a href="roteiro.html">Meu Roteiro</a></li>
+            <li><a href="perfil.html">Configurações</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Meu Roteiro</h1>
+        <p>Monte sua lista de viagens e veja quanto vai custar</p>
+    </header>
+
+    <main class="roteiro-main">
+
+        <section class="rl-resumo" aria-label="Resumo de valores">
+            <div class="rl-total">
+                <span class="rl-rotulo">Total do roteiro</span>
+                <strong id="total-geral">R$ 0,00</strong>
+            </div>
+            <div class="rl-parcial">
+                <span class="rl-rotulo">Já reservado</span>
+                <strong id="total-feito">R$ 0,00</strong>
+            </div>
+            <div class="rl-parcial">
+                <span class="rl-rotulo">Falta reservar</span>
+                <strong id="total-falta">R$ 0,00</strong>
+            </div>
+        </section>
+
+        <section class="rl-form-caixa">
+            <h2>Adicionar viagem</h2>
+            <form id="form-tarefa" novalidate>
+                <div class="rl-campo">
+                    <select id="sel-viagem">
+                        <option value="" disabled selected>Escolha um destino</option>
+                    </select>
+                    <label for="sel-viagem">Destino</label>
+                </div>
+                <div class="rl-campo">
+                    <input id="qtd-pessoas" type="number" min="1" max="20" value="1">
+                    <label for="qtd-pessoas" class="active">Pessoas</label>
+                </div>
+                <div class="rl-campo rl-campo-nota">
+                    <input id="nota" type="text" maxlength="80" autocomplete="off">
+                    <label for="nota">Anotação (opcional)</label>
+                </div>
+                <button type="submit" class="btn">Adicionar ao roteiro</button>
+            </form>
+        </section>
+
+        <section class="rl-lista-caixa">
+            <div class="rl-lista-topo">
+                <h2>Minhas viagens</h2>
+                <button type="button" id="btn-limpar" class="btn-flat" hidden>Limpar lista</button>
+            </div>
+            <p id="lista-vazia" class="rl-vazio">Nenhuma viagem no roteiro. Escolha um destino acima para começar.</p>
+            <ul id="lista-tarefas" class="collection"></ul>
+        </section>
+
+        <p id="erro-json" class="rl-erro" hidden>Não foi possível carregar os destinos. Abra o site por um servidor local (ex.: extensão Live Server do VS Code) e confira se o arquivo data/viagens.json existe.</p>
+
+    </main>
+
+    <footer>
+        <h2>Boas Férias!</h2>
+        <p>Todos os direitos reservados de Horizontes JV</p>
+    </footer>
+
+    <script src="js/jquery-3.5.1.js"></script>
+    <script src="js/roteiro.js"></script>
+</body>
+</html>

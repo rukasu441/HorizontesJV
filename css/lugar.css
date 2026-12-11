@@ -1,0 +1,249 @@
+:root {
+    --fundo: linear-gradient(#4fc3f7, #b3e5fc, #fff8e1);
+    --card: #fff;
+    --texto: #263238;
+    --titulo: #01579b;
+    --borda: #90caf9;
+    --realce: #e1f5fe;
+    --campo: #fff;
+}
+
+[data-tema="escuro"] {
+    --fundo: linear-gradient(#0b3552, #0f2233, #16181d);
+    --card: #1b2a38;
+    --texto: #e3edf5;
+    --titulo: #81d4fa;
+    --borda: #3f6079;
+    --realce: #16384f;
+    --campo: #12202c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+header {
+    background: #0288d1;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 48px;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+.card {
+    background-color: var(--card);
+    color: var(--texto);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.15);
+}
+
+img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+h2 {
+    color: var(--titulo);
+    margin-bottom: 15px;
+}
+
+/* ESTRELAS ACIMA DE MIAMI - EUA */
+.estrelas-destino {
+    color: #ffc107;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 5px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+/* ATIVIDADES */
+.atividades-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.atividade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 5px;
+    transition: 0.3s;
+}
+
+.atividade:hover {
+    transform: translateY(-5px);
+}
+
+.icone-atividade {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.atividade p {
+    color: var(--texto);
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* TABELA DE PREÇOS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #0288d1;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid var(--borda);
+    color: var(--texto);
+}
+
+tr:nth-child(even) {
+    background: var(--realce);
+}
+
+/* MENOR PREÇO - VERDE */
+.preco-menor {
+    color: #16803c;
+    background-color: #e5f7eb;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* MAIOR PREÇO - VERMELHO */
+.preco-maior {
+    color: #d62828;
+    background-color: #fde8e8;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* LINHA DO TOTAL */
+.total {
+    font-size: 18px;
+    background-color: #333;
+    color: white;
+}
+
+.total th {
+    padding: 15px;
+}
+
+/* BOTÕES */
+button, .button {
+    display: inline-block;
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 18px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+button:hover, .button:hover {
+    background: #f57c00;
+}
+
+/* BOTÃO CONTINUAR PLANEJANDO */
+.botao-planejar {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.botao-planejar:hover {
+    background-color: #388e3c;
+    transform: scale(1.05);
+}
+
+/* RODAPÉ */
+footer {
+    background: #01579b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .atividades-container {
+        grid-template-columns: repeat(3, 1fr);
+        row-gap: 25px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 36px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .atividades-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+
+    .botao-planejar {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+}

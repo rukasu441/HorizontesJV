@@ -1,0 +1,249 @@
+:root {
+    --fundo: linear-gradient(#4fc3f7, #b3e5fc, #fff8e1);
+    --card: #fff;
+    --texto: #263238;
+    --titulo: #01579b;
+    --borda: #90caf9;
+    --realce: #e1f5fe;
+    --campo: #fff;
+}
+
+[data-tema="escuro"] {
+    --fundo: linear-gradient(#0b3552, #0f2233, #16181d);
+    --card: #1b2a38;
+    --texto: #e3edf5;
+    --titulo: #81d4fa;
+    --borda: #3f6079;
+    --realce: #16384f;
+    --campo: #12202c;
+}
+.roteiro-main {
+    padding: 24px 0 140px;
+}
+
+.rl-resumo,
+.rl-form-caixa,
+.rl-lista-caixa {
+    grid-column: 1 / -1;
+    border-radius: 15px;
+    background: var(--card);
+    color: var(--texto);
+    box-shadow: 0 4px 12px rgba(1, 87, 155, .12);
+}
+
+.rl-resumo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 20px;
+}
+
+.rl-total,
+.rl-parcial {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px;
+    border-radius: 12px;
+    background: var(--realce);
+    color: var(--titulo);
+}
+
+.rl-total {
+    background: #01579b;
+    color: white;
+}
+
+.rl-rotulo {
+    font-size: 14px;
+}
+
+.rl-form-caixa,
+.rl-lista-caixa {
+    padding: 24px;
+}
+
+.rl-form-caixa h2,
+.rl-lista-topo h2 {
+    color: var(--titulo);
+}
+
+#form-tarefa {
+    display: grid;
+    grid-template-columns: 1.4fr .6fr 1.4fr;
+    gap: 16px;
+    align-items: end;
+    margin-top: 18px;
+}
+
+.rl-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rl-campo label {
+    color: var(--titulo);
+    font-weight: bold;
+}
+
+.rl-campo input,
+.rl-campo select {
+    width: 100%;
+    height: 42px;
+    padding: 8px 10px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: var(--campo);
+    color: var(--texto);
+    font-size: 16px;
+}
+
+#form-tarefa > .btn {
+    grid-column: 1 / -1;
+    width: fit-content;
+    height: 42px;
+    border: 0;
+    border-radius: 50px;
+    padding: 0 24px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: none;
+}
+
+.rl-form-caixa .btn {
+    background: #0288d1;
+}
+
+.rl-form-caixa .btn:hover,
+.rl-form-caixa .btn:focus {
+    background: #01579b;
+}
+
+#btn-limpar {
+    color: #ef6c00;
+    font-weight: bold;
+}
+
+#btn-limpar:hover {
+    background: rgba(239, 108, 0, .15);
+}
+
+.rl-lista-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.rl-vazio {
+    margin-top: 18px;
+    padding: 22px;
+    border-radius: 10px;
+    background: var(--realce);
+    color: var(--texto);
+    text-align: center;
+}
+
+.rl-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 18px;
+}
+
+.rl-item.reservado {
+    background: rgba(76, 175, 80, .15);
+}
+
+.rl-item-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.rl-item-conteudo strong {
+    color: var(--titulo);
+}
+
+.rl-item-nota {
+    color: var(--texto);
+    opacity: .8;
+}
+
+.rl-item-acoes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rl-item-acoes .btn,
+.rl-item-acoes .btn-flat {
+    text-transform: none;
+}
+
+.rl-item-acoes .btn-small {
+    background: #0288d1;
+}
+
+.rl-item-acoes .btn-small:hover {
+    background: #01579b;
+}
+
+.rl-item-acoes .rl-remover {
+    background: #ef6c00;
+}
+
+.rl-item-acoes .rl-remover:hover {
+    background: #c95a00;
+}
+
+.rl-item-acoes .btn-small {
+    height: 36px;
+    border: 0;
+    border-radius: 50px;
+    padding: 0 14px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btn-limpar {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.rl-erro {
+    grid-column: 1 / -1;
+    padding: 16px;
+    border-radius: 10px;
+    background: #ffebee;
+    color: #b71c1c;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .rl-resumo {
+        grid-template-columns: 1fr;
+    }
+
+    #form-tarefa {
+        grid-template-columns: 1fr;
+    }
+
+    #form-tarefa > .btn {
+        width: 100%;
+    }
+
+    .rl-item {
+        grid-template-columns: 1fr;
+    }
+
+    .rl-item-acoes {
+        justify-content: flex-end;
+        flex-wrap: wrap;
+    }
+}

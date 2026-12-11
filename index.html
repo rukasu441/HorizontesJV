@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontes JV</title>
+    <link rel="stylesheet" href="css/destinos.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/tema.js"></script>
+</head>
+<body class="destinos-page">
+
+    <nav class="navbar">
+        <div class="nav-logo">
+            <a href="index.html">Horizontes JV</a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinos.html">Destinos</a></li>
+            <li><a href="roteiro.html">Meu Roteiro</a></li>
+            <li><a href="perfil.html">Configurações</a></li>
+        </ul>
+    </nav>
+
+    <main class="home-main">
+
+                 <div class="home-busca-caixa">
+                <form class="home-busca">
+                    <input type="search" placeholder="Pesquise um destino..." autocomplete="off" aria-label="Pesquisar destino">
+                    <button type="submit">Buscar</button>
+                </form>
+                <ul class="busca-sugestoes" id="sugestoes" hidden></ul>
+                <p class="busca-aviso" id="busca-aviso" hidden></p>
+            </div>
+
+        <section class="home-banner" aria-label="Destinos em destaque">
+
+            <article class="banner-slide ativo" style="background-image: url('img/Paris.jpg')">
+                <div class="banner-texto">
+                    <h2>Paris</h2>
+                    <p>A cidade luz espera por você</p>
+                    <div class="banner-botoes">
+                        <a class="destinos-button banner-planejar" href="roteiro.html">Planejar minha viagem</a>
+                        <a class="banner-link" href="detalhes/lugar6.html">Conhecer Paris</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="banner-slide" style="background-image: url('img/Rj.jpg')">
+                <div class="banner-texto">
+                    <h2>Rio de Janeiro</h2>
+                    <p>Praias, montanhas e muita energia</p>
+                    <div class="banner-botoes">
+                        <a class="destinos-button banner-planejar" href="roteiro.html">Planejar minha viagem</a>
+                        <a class="banner-link" href="detalhes/lugar5.html">Conhecer o Rio</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="banner-slide" style="background-image: url('img/Miami.jpg')">
+                <div class="banner-texto">
+                    <h2>Miami</h2>
+                    <p>Sol, mar e noites animadas</p>
+                    <div class="banner-botoes">
+                        <a class="destinos-button banner-planejar" href="roteiro.html">Planejar minha viagem</a>
+                        <a class="banner-link" href="detalhes/lugar2.html">Conhecer Miami</a>
+                    </div>
+                </div>
+            </article>
+
+            <button type="button" class="banner-seta anterior" aria-label="Destino anterior">&#8249;</button>
+            <button type="button" class="banner-seta proxima" aria-label="Próximo destino">&#8250;</button>
+            <div class="banner-pontos"></div>
+        </section>
+
+        <section>
+            <h2 class="home-titulo">Destinos mais visitados</h2>
+
+            <div class="home-grid">
+                <section class="destinos-card">
+                    <figure class="destinos-photo">
+                        <img src="img/PortoPernam.jpg" alt="Porto de Galinhas">
+                    </figure>
+                    <div class="destinos-info">
+                        <h2>Porto de Galinhas</h2>
+                        <a class="destinos-button" href="detalhes/lugar.html">Explorar destino</a>
+                    </div>
+                </section>
+
+                <section class="destinos-card">
+                    <figure class="destinos-photo">
+                        <img src="img/Niagara.jpg" alt="Cataratas do Niágara">
+                    </figure>
+                    <div class="destinos-info">
+                        <h2>Cataratas do Niágara</h2>
+                        <a class="destinos-button" href="detalhes/lugar4.html">Explorar destino</a>
+                    </div>
+                </section>
+
+                <section class="destinos-card">
+                    <figure class="destinos-photo">
+                        <img src="img/LosAngeles.jpg" alt="Los Angeles">
+                    </figure>
+                    <div class="destinos-info">
+                        <h2>Los Angeles</h2>
+                        <a class="destinos-button" href="detalhes/lugar3.html">Explorar destino</a>
+                    </div>
+                </section>
+            </div>
+        </section>
+     
+        <section class="home-newsletter">
+            <svg class="newsletter-icone" viewBox="0 0 64 64" fill="none" stroke="#01579b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="14" width="46" height="34" rx="5"/>
+                <path d="M8 18l21 16 21-16"/>
+                <circle cx="50" cy="42" r="11" fill="#ff9800" stroke="white"/>
+                <text x="50" y="47" text-anchor="middle" font-size="14" font-weight="bold" fill="white" stroke="none">%</text>
+            </svg>
+
+            <div class="newsletter-conteudo">
+                <h2>Inscreva-se para receber ofertas exclusivas</h2>
+                <form class="newsletter-form" novalidate>
+                    <input type="email" id="newsletter-email" placeholder="Insira seu e-mail" aria-label="Seu e-mail">
+                    <button type="submit">Quero recebê-las!</button>
+                </form>
+                <p class="newsletter-msg" id="newsletter-msg" role="status">Você receberá e-mails promocionais da Horizontes JV.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Boas Férias!</h2>
+        <p>Todos os direitos reservados de Horizontes JV</p>
+    </footer>
+
+    <script src="js/home.js" defer></script>
+</body>
+</html>

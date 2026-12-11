@@ -1,0 +1,11 @@
+[
+  { "id": "porto-de-galinhas", "nome": "Porto de Galinhas", "precoPorPessoa": 3200 },
+  { "id": "miami", "nome": "Miami", "precoPorPessoa": 9900 },
+  { "id": "los-angeles", "nome": "Los Angeles", "precoPorPessoa": 9500 },
+  { "id": "niagara", "nome": "Cataratas do Niagara", "precoPorPessoa": 3200 },
+  { "id": "rio-de-janeiro", "nome": "Rio de Janeiro", "precoPorPessoa": 3300 },
+  { "id": "paris", "nome": "Paris", "precoPorPessoa": 6300 },
+  { "id": "londres", "nome": "Londres", "precoPorPessoa": 6700 },
+  { "id": "roma", "nome": "Roma", "precoPorPessoa": 6500 },
+  { "id": "toquio", "nome": "Toquio", "precoPorPessoa": 6200 }
+]
